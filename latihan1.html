@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Biodata</title>
+    <script>
+        function kirim() {
+            var nim = document.form1.nim.value;
+            var nama = document.form1.nama.value;
+
+            var jk = "";
+            if (document.form1.pria.checked) {
+                jk = "Pria";
+            } else if (document.form1.wanita.checked) {
+                jk = "Wanita";
+            }
+
+            var agama = document.form1.agama.value;
+
+            var status = "";
+            if (document.form1.status.checked) {
+                status = "Sudah Menikah";
+            } else {
+                status = "Belum Menikah";
+            }
+
+            var jurusan = document.form1.jurusan.value;
+            var komentar = document.form1.komentar.value;
+
+            document.form1.onim.value = nim;
+            document.form1.onama.value = nama;
+            document.form1.ojk.value = jk;
+            document.form1.oagama.value = agama;
+            document.form1.ostatus.value = status;
+            document.form1.ojurusan.value = jurusan;
+            document.form1.okomentar.value = komentar;
+        }
+    </script>
+</head>
+<body>
+
+<h2>Form Input Biodata</h2>
+
+<form name="form1">
+NIM: <input type="text" name="nim"><br><br>
+Nama: <input type="text" name="nama"><br><br>
+
+Jenis Kelamin:
+<input type="radio" name="pria">Pria
+<input type="radio" name="wanita">Wanita
+<br><br>
+
+Agama:
+<select name="agama">
+<option>Islam</option>
+<option>Kristen</option>
+<option>Hindu</option>
+<option>Buddha</option>
+</select>
+<br><br>
+
+Status:
+<input type="checkbox" name="status"> Menikah
+<br><br>
+
+Jurusan:
+<select name="jurusan">
+<option>Teknologi Informasi</option>
+<option>Pariwisata</option>
+<option>Teknik Industri</option>
+</select>
+<br><br>
+
+Komentar:<br>
+<textarea name="komentar"></textarea>
+<br><br>
+
+<input type="button" value="KIRIM" onclick="kirim()">
+<input type="reset" value="RESET">
+
+<h3>Output</h3>
+
+NIM: <input type="text" name="onim"><br>
+Nama: <input type="text" name="onama"><br>
+JK: <input type="text" name="ojk"><br>
+Agama: <input type="text" name="oagama"><br>
+Status: <input type="text" name="ostatus"><br>
+Jurusan: <input type="text" name="ojurusan"><br>
+Komentar: <textarea name="okomentar"></textarea>
+
+</form>
+
+</body>
+</html>

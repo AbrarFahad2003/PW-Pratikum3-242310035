@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faktorial</title>
+    <script>
+        function hitung() {
+            var n = parseInt(document.form3.n.value);
+            var faktorial = 1;
+            var jumlah = 0;
+
+            for (var i = 1; i <= n; i++) {
+                faktorial *= i;
+                jumlah += i;
+            }
+
+            document.form3.faktorial.value = faktorial;
+            document.form3.jumlah.value = jumlah;
+        }
+    </script>
+</head>
+<body>
+
+<form name="form3">
+Masukkan N: <input type="text" name="n"><br><br>
+
+<input type="button" value="HITUNG" onclick="hitung()">
+
+<br><br>
+
+Faktorial: <input type="text" name="faktorial"><br>
+Jumlah Deret: <input type="text" name="jumlah">
+
+</form>
+
+</body>
+</html>

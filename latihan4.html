@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saldo Tabungan</title>
+    <script>
+        function hitung() {
+            var saldo = parseFloat(document.form4.saldo.value);
+            var bunga = parseFloat(document.form4.bunga.value) / 100;
+            var waktu = parseInt(document.form4.waktu.value);
+
+            var hasil = "";
+
+            for (var i = 1; i <= waktu; i++) {
+                saldo = saldo + (saldo * bunga);
+                hasil += "Saldo Bulan " + i + " = Rp. " + saldo + "<br>";
+            }
+
+            document.getElementById("output").innerHTML = hasil;
+        }
+    </script>
+</head>
+<body>
+
+<form name="form4">
+Saldo Awal: <input type="text" name="saldo"><br><br>
+Bunga (%): <input type="text" name="bunga"><br><br>
+Waktu (bulan): <input type="text" name="waktu"><br><br>
+
+<input type="button" value="HITUNG" onclick="hitung()">
+</form>
+
+<h3>Hasil:</h3>
+<p id="output"></p>
+
+</body>
+</html>
